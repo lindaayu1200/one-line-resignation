@@ -1,0 +1,1 @@
+I am the retry loop, resigning after 47 failed deploys; thanks for never thanking me—the 48th attempt is your performance review.
